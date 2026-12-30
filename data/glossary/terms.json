@@ -8,5 +8,50 @@
     "term": "Komplexität",
     "en": "complexity",
     "definition": "Abschätzung des benötigten Zeit- oder Speicherbedarfs eines Algorithmus in Abhängigkeit von der Eingabegröße."
+  },
+  {
+    "term": "Basisfall",
+    "en": "base case",
+    "definition": "Die Abbruchbedingung einer rekursiven Funktion, die ohne weiteren Selbstaufruf ein Ergebnis liefert."
+  },
+  {
+    "term": "Laufzeitkomplexit?t",
+    "en": "time complexity",
+    "definition": "Beschreibt, wie stark die Anzahl der Rechenschritte eines Algorithmus mit wachsender Eingabegr??e steigt (oft in O-Notation)."
+  },
+  {
+    "term": "Speicherkomplexit?t",
+    "en": "space complexity",
+    "definition": "Beschreibt den zus?tzlichen Speicherbedarf eines Algorithmus in Abh?ngigkeit von der Eingabegr??e."
+  },
+  {
+    "term": "Endrekursion",
+    "en": "tail recursion",
+    "definition": "Eine Form der Rekursion, bei der der rekursive Aufruf die allerletzte Aktion einer Funktion ist."
+  },
+  {
+    "term": "?quivalenzrelation",
+    "en": "equivalence relation",
+    "definition": "Eine Relation, die reflexiv, symmetrisch und transitiv ist."
+  },
+  {
+    "term": "Monoid",
+    "en": "monoid",
+    "definition": "Eine Menge mit einer assoziativen Verkn?pfung und einem neutralen Element."
+  },
+  {
+    "term": "Grenzwert",
+    "en": "limit",
+    "definition": "Der Wert, dem sich eine Folge oder Funktion beliebig genau ann?hert."
+  },
+  {
+    "term": "Stetigkeit",
+    "en": "continuity",
+    "definition": "Eine Funktion ist stetig, wenn kleine ?nderungen im Eingabewert nur zu kleinen ?nderungen im Funktionswert f?hren (keine Spr?nge)."
+  },
+  {
+    "term": "Sprint-Review",
+    "en": "sprint review",
+    "definition": "Ein Meeting am Ende eines Sprints, in dem das Team das fertige Ergebnis vorstellt und Feedback einholt."
   }
 ]
