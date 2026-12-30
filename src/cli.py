@@ -14,17 +14,27 @@ def find_terms(text: str, glossary: list[dict]) -> list[dict]:
 
 def main() -> None:
     glossary = load_glossary()
-    text = input("Frage oder Text eingeben: ").strip()
-    treffer = find_terms(text, glossary)
+    while True:
+        text = input("Frage oder Text eingeben (oder 'exit' zum Beenden): ").strip()
+        if text.lower() in {"exit", "quit", "beenden", "q"}:
+            break
+        if not text:
+            continue
 
-    result = ask_tutor(text, treffer)
-    print("\n--- Inhalt ---")
-    print(result.inhalt)
-    print("\n--- Grammatik ---")
-    print(result.grammatik_korrektur)
-    print("\n--- Wortschatz ---")
-    for v in result.vokabeln:
-        print(f"- {v}")
+        treffer = find_terms(text, glossary)
+        result = ask_tutor(text, treffer)
+
+        print("\n--- Gesamturteil ---")
+        print(result.verdict)
+        print("\n--- Inhalt ---")
+        print(result.content)
+        print("\n--- Grammatik ---")
+        print(result.grammar)
+        print("\n--- Wortschatz ---")
+        print(result.vocabulary)
+        print("\n--- Nächster Schritt ---")
+        print(result.next_question)
+
 
 
 if __name__ == "__main__":
