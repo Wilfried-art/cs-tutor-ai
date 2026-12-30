@@ -1,0 +1,12 @@
+[
+  {
+    "term": "Rekursion",
+    "en": "recursion",
+    "definition": "Eine Funktion ruft sich selbst mit einem vereinfachten Teilproblem bis zu einem Basisfall auf."
+  },
+  {
+    "term": "Komplexität",
+    "en": "complexity",
+    "definition": "Abschätzung des benötigten Zeit- oder Speicherbedarfs eines Algorithmus in Abhängigkeit von der Eingabegröße."
+  }
+]
